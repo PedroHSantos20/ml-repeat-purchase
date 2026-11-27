@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "asttokens==3.0.2",
+    "catboost>=1.2.8",
     "cloudpickle==3.1.2",
     "colorama==0.4.6",
     "comm==0.2.3",
@@ -25,6 +26,7 @@ dependencies = [
     "jupyter-core==5.9.1",
     "kaleido>=1.0",
     "kiwisolver==1.5.1",
+    "lightgbm>=4.6.0",
     "matplotlib==3.11.2",
     "matplotlib-inline==0.2.2",
     "narwhals==2.26.0",
@@ -53,8 +55,10 @@ dependencies = [
     "stack-data==0.6.3",
     "threadpoolctl==3.7.0",
     "tornado==6.5.10",
+    "tqdm>=4.67.0",
     "traitlets==5.16.1",
     "typing-extensions==4.16.0",
     "tzdata==2026.4",
     "wcwidth==0.9.1",
+    "xgboost>=3.0.0",
 ]
