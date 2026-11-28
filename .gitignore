@@ -230,3 +230,4 @@ __pycache__/
 
 data/*
 !data/.gitkeepmodels/*.joblib
+models/*.joblib
