@@ -229,4 +229,4 @@ __pycache__/
 .ipynb_checkpoints/
 
 data/*
-!data/.gitkeep
+!data/.gitkeepmodels/*.joblib
