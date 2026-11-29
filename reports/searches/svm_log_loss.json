@@ -1,0 +1,1577 @@
+{
+ "direction": "MINIMIZE",
+ "user_attrs": {
+  "experiment_version": "project_v1",
+  "gap_days": 90,
+  "input_fingerprint": "ea2a51e807af9f66e4db3b10205b10da157151090877ebb56bc827a76c099937",
+  "objective": "log_loss",
+  "validation_years": [
+   2020,
+   2021,
+   2022,
+   2023
+  ]
+ },
+ "trials": [
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 8.471801418819979,
+    "gamma": 0.024810409748678097,
+    "class_weight": "none",
+    "calibration": "isotonic"
+   },
+   "value": 0.5751129513034666,
+   "user_attrs": {
+    "balanced_accuracy": 0.6700214815164535,
+    "f1": 0.7449518484001243,
+    "log_loss": 0.5751129513034666,
+    "overfit_gap": 0.04577287846979844,
+    "roc_auc": 0.7685759305625264,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.012087541473056965,
+    "gamma": 0.7579479953348001,
+    "class_weight": "none",
+    "calibration": "isotonic"
+   },
+   "value": 0.6057671707068641,
+   "user_attrs": {
+    "balanced_accuracy": 0.6747049242245409,
+    "f1": 0.7347334410339257,
+    "log_loss": 0.6057671707068641,
+    "overfit_gap": 0.09432450285052169,
+    "roc_auc": 0.7442752297128088,
+    "threshold": 0.55
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.5342937261279778,
+    "gamma": 0.0014618962793704966,
+    "class_weight": "none",
+    "calibration": "isotonic"
+   },
+   "value": 0.6347473366958758,
+   "user_attrs": {
+    "balanced_accuracy": 0.6242398848024173,
+    "f1": 0.7384703523345746,
+    "log_loss": 0.6347473366958758,
+    "overfit_gap": 0.07560447970709722,
+    "roc_auc": 0.7780740102485038,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.0629064429458615,
+    "gamma": 0.011400863701127324,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5651610263211129,
+   "user_attrs": {
+    "balanced_accuracy": 0.6467659695009679,
+    "f1": 0.7390521895620876,
+    "log_loss": 0.5651610263211129,
+    "overfit_gap": 0.0014134306453483514,
+    "roc_auc": 0.7750238294700315,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 72.86653737491046,
+    "gamma": 0.17123375973163968,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.6357811564303861,
+   "user_attrs": {
+    "balanced_accuracy": 0.5968615740522166,
+    "f1": 0.7213859698949162,
+    "log_loss": 0.6357811564303861,
+    "overfit_gap": 0.11745668415652519,
+    "roc_auc": 0.6982851736509533,
+    "threshold": 0.44
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.013726318898045875,
+    "gamma": 0.43379206974909373,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.6041214874660655,
+   "user_attrs": {
+    "balanced_accuracy": 0.6091036778244654,
+    "f1": 0.7263853000287109,
+    "log_loss": 0.6041214874660655,
+    "overfit_gap": 0.042041931619250544,
+    "roc_auc": 0.7452221702912237,
+    "threshold": 0.43
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 75.56810141274431,
+    "gamma": 0.12604664585649453,
+    "class_weight": "none",
+    "calibration": "isotonic"
+   },
+   "value": 0.6295674816427279,
+   "user_attrs": {
+    "balanced_accuracy": 0.605437656390161,
+    "f1": 0.7186499854524294,
+    "log_loss": 0.6295674816427279,
+    "overfit_gap": 0.22605537868949982,
+    "roc_auc": 0.7112606534101575,
+    "threshold": 0.45
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.015167330688076212,
+    "gamma": 0.0020013420622879987,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5782767952794583,
+   "user_attrs": {
+    "balanced_accuracy": 0.6356900051933336,
+    "f1": 0.735659373151981,
+    "log_loss": 0.5782767952794583,
+    "overfit_gap": 0.006384282651091783,
+    "roc_auc": 0.7620286035009026,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.0366181922039243,
+    "gamma": 0.16172900811143134,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.6066906941482492,
+   "user_attrs": {
+    "balanced_accuracy": 0.6141718993437515,
+    "f1": 0.726745870762098,
+    "log_loss": 0.6066906941482492,
+    "overfit_gap": 0.03315319600948463,
+    "roc_auc": 0.7508779893337792,
+    "threshold": 0.42
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 6.720930050156114,
+    "gamma": 0.08241925264876443,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5903136379353666,
+   "user_attrs": {
+    "balanced_accuracy": 0.6556312260988622,
+    "f1": 0.739382829208677,
+    "log_loss": 0.5903136379353666,
+    "overfit_gap": 0.08070353666233072,
+    "roc_auc": 0.7504762874836475,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 40.45897835122574,
+    "gamma": 0.00010719864040714898,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5573871990205564,
+   "user_attrs": {
+    "balanced_accuracy": 0.6753293045654124,
+    "f1": 0.7415873015873016,
+    "log_loss": 0.5573871990205564,
+    "overfit_gap": 0.00020494962409497997,
+    "roc_auc": 0.782646667850482,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 10.432654865007873,
+    "gamma": 0.0007035862301495863,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5550043746175579,
+   "user_attrs": {
+    "balanced_accuracy": 0.675526415183419,
+    "f1": 0.7423137876386687,
+    "log_loss": 0.5550043746175579,
+    "overfit_gap": 0.0017358541790973014,
+    "roc_auc": 0.7834482654647307,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 66.19201818938872,
+    "gamma": 0.00014142927251157338,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.555454221633582,
+   "user_attrs": {
+    "balanced_accuracy": 0.6913684434162692,
+    "f1": 0.7473240350308141,
+    "log_loss": 0.555454221633582,
+    "overfit_gap": 0.00117898600786695,
+    "roc_auc": 0.784227183934,
+    "threshold": 0.43
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 40.9839653042929,
+    "gamma": 0.0016832993419806806,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5669134743918073,
+   "user_attrs": {
+    "balanced_accuracy": 0.6448444360511779,
+    "f1": 0.7386363636363636,
+    "log_loss": 0.5669134743918073,
+    "overfit_gap": 0.034608042145243934,
+    "roc_auc": 0.7749687422150628,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 3.780002002043996,
+    "gamma": 0.00039120422103234404,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5602984576884285,
+   "user_attrs": {
+    "balanced_accuracy": 0.6976582786459563,
+    "f1": 0.7416331994645248,
+    "log_loss": 0.5602984576884285,
+    "overfit_gap": 0.0026928995697146907,
+    "roc_auc": 0.7773479039288729,
+    "threshold": 0.45
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 3.2040148502857075,
+    "gamma": 0.0010042075200030957,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5568677378568095,
+   "user_attrs": {
+    "balanced_accuracy": 0.6747875454416694,
+    "f1": 0.7461658841940532,
+    "log_loss": 0.5568677378568095,
+    "overfit_gap": 0.00035309962750659785,
+    "roc_auc": 0.7823365087616955,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 2.2001762809772463,
+    "gamma": 0.003441141388749886,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5550219589993561,
+   "user_attrs": {
+    "balanced_accuracy": 0.6492788348047779,
+    "f1": 0.7415393830488171,
+    "log_loss": 0.5550219589993561,
+    "overfit_gap": 0.0036433991012845557,
+    "roc_auc": 0.7828408316847839,
+    "threshold": 0.35
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 9.62155874394232,
+    "gamma": 0.0019722934709241976,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5550202390851947,
+   "user_attrs": {
+    "balanced_accuracy": 0.6762523015910487,
+    "f1": 0.7418944691671965,
+    "log_loss": 0.5550202390851947,
+    "overfit_gap": 0.006107462056315349,
+    "roc_auc": 0.7830297330768095,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.053376888631700564,
+    "gamma": 0.00012356465318450214,
+    "class_weight": "none",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5813519456940945,
+   "user_attrs": {
+    "balanced_accuracy": 0.6355389263962986,
+    "f1": 0.7359716479621973,
+    "log_loss": 0.5813519456940945,
+    "overfit_gap": 0.008465207977062739,
+    "roc_auc": 0.7618004030679679,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 7.592064431046947,
+    "gamma": 0.00030831275397326434,
+    "class_weight": "none",
+    "calibration": "isotonic"
+   },
+   "value": 0.6202843582357356,
+   "user_attrs": {
+    "balanced_accuracy": 0.698187054435579,
+    "f1": 0.7404169468728985,
+    "log_loss": 0.6202843582357356,
+    "overfit_gap": 0.06387217272946533,
+    "roc_auc": 0.7807611648074257,
+    "threshold": 0.43
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 35.609818928120156,
+    "gamma": 0.001993269339978219,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5534921614606712,
+   "user_attrs": {
+    "balanced_accuracy": 0.6777961380482508,
+    "f1": 0.7431659249841068,
+    "log_loss": 0.5534921614606712,
+    "overfit_gap": 0.008743711369526869,
+    "roc_auc": 0.7854522482822481,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 24.789846787961668,
+    "gamma": 0.0008386935784183793,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5539080776247998,
+   "user_attrs": {
+    "balanced_accuracy": 0.6793269911713329,
+    "f1": 0.7478753541076487,
+    "log_loss": 0.5539080776247998,
+    "overfit_gap": 0.004562478004515924,
+    "roc_auc": 0.7842186965111144,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 86.41721540586828,
+    "gamma": 0.005188738348726613,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5670467542788483,
+   "user_attrs": {
+    "balanced_accuracy": 0.6833801520230396,
+    "f1": 0.7460875119770042,
+    "log_loss": 0.5670467542788483,
+    "overfit_gap": 0.028469835915168357,
+    "roc_auc": 0.7756485315091945,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 21.74311274359231,
+    "gamma": 0.0010689395416072812,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5533646285572662,
+   "user_attrs": {
+    "balanced_accuracy": 0.6799017987819271,
+    "f1": 0.7477931904161412,
+    "log_loss": 0.5533646285572662,
+    "overfit_gap": 0.004799222998755681,
+    "roc_auc": 0.7846085730479175,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 14.94785396205689,
+    "gamma": 0.00538928214709237,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5547789498312646,
+   "user_attrs": {
+    "balanced_accuracy": 0.6583447429299845,
+    "f1": 0.7480503899220156,
+    "log_loss": 0.5547789498312646,
+    "overfit_gap": 0.012601490427720713,
+    "roc_auc": 0.7853752050539098,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 23.627111446028664,
+    "gamma": 0.00031231403714363046,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5572909500767631,
+   "user_attrs": {
+    "balanced_accuracy": 0.6748005287757897,
+    "f1": 0.7427307206068268,
+    "log_loss": 0.5572909500767631,
+    "overfit_gap": 0.007468305190109603,
+    "roc_auc": 0.7803682470403511,
+    "threshold": 0.42
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 32.831339462022214,
+    "gamma": 0.0009783386399348551,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5535370233882011,
+   "user_attrs": {
+    "balanced_accuracy": 0.6803255275954865,
+    "f1": 0.7480290129296752,
+    "log_loss": 0.5535370233882011,
+    "overfit_gap": 0.005665589461002846,
+    "roc_auc": 0.7846039063377588,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.8646540116014761,
+    "gamma": 0.00017615960779588402,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5764523669360638,
+   "user_attrs": {
+    "balanced_accuracy": 0.650743590954157,
+    "f1": 0.737386018237082,
+    "log_loss": 0.5764523669360638,
+    "overfit_gap": 0.00525758932385087,
+    "roc_auc": 0.7677150503117216,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 19.30314931498106,
+    "gamma": 0.00013966266824932478,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.6318736758128565,
+   "user_attrs": {
+    "balanced_accuracy": 0.6728660119918795,
+    "f1": 0.7457098283931357,
+    "log_loss": 0.6318736758128565,
+    "overfit_gap": 0.07559654210457373,
+    "roc_auc": 0.780725915516262,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 43.28169729764343,
+    "gamma": 0.0433306156239532,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5902386572643453,
+   "user_attrs": {
+    "balanced_accuracy": 0.657913932297814,
+    "f1": 0.7367769873182802,
+    "log_loss": 0.5902386572643453,
+    "overfit_gap": 0.08230708582603005,
+    "roc_auc": 0.7504429683329112,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 4.382841029227442,
+    "gamma": 0.0038731451625805373,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5529445879703503,
+   "user_attrs": {
+    "balanced_accuracy": 0.6821254898257874,
+    "f1": 0.7476220672162334,
+    "log_loss": 0.5529445879703503,
+    "overfit_gap": 0.005545710425938738,
+    "roc_auc": 0.7850682860496706,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 3.545046346931117,
+    "gamma": 0.007584578125147822,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5532810209588086,
+   "user_attrs": {
+    "balanced_accuracy": 0.7030321986686181,
+    "f1": 0.7475825275091698,
+    "log_loss": 0.5532810209588086,
+    "overfit_gap": 0.00826564568832408,
+    "roc_auc": 0.786723018889918,
+    "threshold": 0.45
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 37.881848866743226,
+    "gamma": 0.0024503182145772236,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.5731090957480144,
+   "user_attrs": {
+    "balanced_accuracy": 0.7053774609319674,
+    "f1": 0.7483266398929049,
+    "log_loss": 0.5731090957480144,
+    "overfit_gap": 0.03320985936905288,
+    "roc_auc": 0.7844607913359309,
+    "threshold": 0.44
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 5.562027618251794,
+    "gamma": 0.01522546534059937,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5633749620204015,
+   "user_attrs": {
+    "balanced_accuracy": 0.6783414380812993,
+    "f1": 0.7442893401015228,
+    "log_loss": 0.5633749620204015,
+    "overfit_gap": 0.024022053108463226,
+    "roc_auc": 0.7795123737279345,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.6845115129781316,
+    "gamma": 0.020528700577830603,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5606709506626899,
+   "user_attrs": {
+    "balanced_accuracy": 0.6473148104433218,
+    "f1": 0.7455028015334709,
+    "log_loss": 0.5606709506626899,
+    "overfit_gap": 0.011616125948898798,
+    "roc_auc": 0.7827551766011003,
+    "threshold": 0.35
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 87.3436145218862,
+    "gamma": 0.001150690477976431,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.553975849759618,
+   "user_attrs": {
+    "balanced_accuracy": 0.6780687880647751,
+    "f1": 0.7437281676722769,
+    "log_loss": 0.553975849759618,
+    "overfit_gap": 0.008591142823854675,
+    "roc_auc": 0.7849741180047087,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 2.837279217424782,
+    "gamma": 0.05527494053272481,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5732542167211321,
+   "user_attrs": {
+    "balanced_accuracy": 0.6825787262168925,
+    "f1": 0.746658179503501,
+    "log_loss": 0.5732542167211321,
+    "overfit_gap": 0.046276007404215475,
+    "roc_auc": 0.7676288152727839,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 3.685183559374421,
+    "gamma": 0.004819883884893111,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5527788422236252,
+   "user_attrs": {
+    "balanced_accuracy": 0.680581653368585,
+    "f1": 0.7463538363982245,
+    "log_loss": 0.5527788422236252,
+    "overfit_gap": 0.005846605991420922,
+    "roc_auc": 0.7855996716803797,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 0.5224246387238392,
+    "gamma": 0.0013541680634553078,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5637234547612132,
+   "user_attrs": {
+    "balanced_accuracy": 0.6634719796043624,
+    "f1": 0.7463414634146341,
+    "log_loss": 0.5637234547612132,
+    "overfit_gap": 0.0002103343570415972,
+    "roc_auc": 0.7770632498535456,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 2.7077421180626313,
+    "gamma": 0.005494434994140823,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5530137880451361,
+   "user_attrs": {
+    "balanced_accuracy": 0.6788867381143477,
+    "f1": 0.7454084863837872,
+    "log_loss": 0.5530137880451361,
+    "overfit_gap": 0.005472470957675835,
+    "roc_auc": 0.7856660017303259,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 1.1604910775672617,
+    "gamma": 0.005587308522272917,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5542241477598093,
+   "user_attrs": {
+    "balanced_accuracy": 0.6737264529531184,
+    "f1": 0.742749054224464,
+    "log_loss": 0.5542241477598093,
+    "overfit_gap": 0.0030391219645443113,
+    "roc_auc": 0.7843362571751221,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 5.941272977073112,
+    "gamma": 0.0031280948727808906,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5531077555633452,
+   "user_attrs": {
+    "balanced_accuracy": 0.6862707143194373,
+    "f1": 0.7479206653870761,
+    "log_loss": 0.5531077555633452,
+    "overfit_gap": 0.005685096641531356,
+    "roc_auc": 0.7847873789939888,
+    "threshold": 0.42
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 3.492204763849027,
+    "gamma": 0.0003763884480124611,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5624349232683536,
+   "user_attrs": {
+    "balanced_accuracy": 0.670747367924083,
+    "f1": 0.7445482866043613,
+    "log_loss": 0.5624349232683536,
+    "overfit_gap": 0.0005772235445477003,
+    "roc_auc": 0.7793043470288554,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 2.473551389859134,
+    "gamma": 0.007292750896550229,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.5687797229234013,
+   "user_attrs": {
+    "balanced_accuracy": 0.6671179358859355,
+    "f1": 0.7465437788018433,
+    "log_loss": 0.5687797229234013,
+    "overfit_gap": 0.02578125516592447,
+    "roc_auc": 0.7879038658858655,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 6.287938072815312,
+    "gamma": 0.0034453498599641146,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.5696843419458821,
+   "user_attrs": {
+    "balanced_accuracy": 0.6884944053632973,
+    "f1": 0.7477477477477478,
+    "log_loss": 0.5696843419458821,
+    "overfit_gap": 0.026244319094640672,
+    "roc_auc": 0.7867353821023932,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 1.3093899553328596,
+    "gamma": 0.05579850641560442,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5712005533360967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6698704027194183,
+    "f1": 0.7452683834936394,
+    "log_loss": 0.5712005533360967,
+    "overfit_gap": 0.034752959199633476,
+    "roc_auc": 0.7708506426699122,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 3.159313315799385,
+    "gamma": 0.003562516379964287,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5532219321422949,
+   "user_attrs": {
+    "balanced_accuracy": 0.6771918228601104,
+    "f1": 0.7444655281467426,
+    "log_loss": 0.5532219321422949,
+    "overfit_gap": 0.004115507697943083,
+    "roc_auc": 0.7847387658082035,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 7.426983651906328,
+    "gamma": 0.0007084998936862986,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5556559340634406,
+   "user_attrs": {
+    "balanced_accuracy": 0.678538548699306,
+    "f1": 0.7450110864745011,
+    "log_loss": 0.5556559340634406,
+    "overfit_gap": 0.0011214968945816028,
+    "roc_auc": 0.7834565868958091,
+    "threshold": 0.42
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 5.848256600403257,
+    "gamma": 0.0019505162131704006,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5571454370005442,
+   "user_attrs": {
+    "balanced_accuracy": 0.6696862754355318,
+    "f1": 0.7411358644493253,
+    "log_loss": 0.5571454370005442,
+    "overfit_gap": 0.01656784541080847,
+    "roc_auc": 0.7794868248892387,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 2.6489659270609427,
+    "gamma": 0.0026318485488863066,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5571673769276565,
+   "user_attrs": {
+    "balanced_accuracy": 0.6707603512582032,
+    "f1": 0.7411135577225543,
+    "log_loss": 0.5571673769276565,
+    "overfit_gap": 0.01428227095490564,
+    "roc_auc": 0.7790511204994948,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 14.81560900745185,
+    "gamma": 0.0022285318476220834,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5531695915180318,
+   "user_attrs": {
+    "balanced_accuracy": 0.6817773004107455,
+    "f1": 0.7472248652077387,
+    "log_loss": 0.5531695915180318,
+    "overfit_gap": 0.007018670976319696,
+    "roc_auc": 0.7850892395481222,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 1.2590386737859096,
+    "gamma": 0.0023815624917586232,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5583911756219618,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656165903403994,
+    "f1": 0.7407407407407407,
+    "log_loss": 0.5583911756219618,
+    "overfit_gap": 0.009526083235821853,
+    "roc_auc": 0.7776328219738452,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 17.20138587759064,
+    "gamma": 0.0023180944332049547,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5530242780294992,
+   "user_attrs": {
+    "balanced_accuracy": 0.6810053821821443,
+    "f1": 0.7465905486837933,
+    "log_loss": 0.5530242780294992,
+    "overfit_gap": 0.007405780423659497,
+    "roc_auc": 0.7853957770855347,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 9.390499383357115,
+    "gamma": 0.0029119991222204245,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5530496741200822,
+   "user_attrs": {
+    "balanced_accuracy": 0.6806571927671026,
+    "f1": 0.7461928934010152,
+    "log_loss": 0.5530496741200822,
+    "overfit_gap": 0.006855831536925372,
+    "roc_auc": 0.7852731431863377,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "C": 35.6240724659162,
+    "gamma": 0.006192242684113808,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5761461421021301,
+   "user_attrs": {
+    "balanced_accuracy": 0.6363438931117511,
+    "f1": 0.7408056042031523,
+    "log_loss": 0.5761461421021301,
+    "overfit_gap": 0.06801701087543854,
+    "roc_auc": 0.7713774688787446,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 2.0246254346179837,
+    "gamma": 0.002952455507048499,
+    "class_weight": "balanced",
+    "calibration": "isotonic"
+   },
+   "value": 0.585661534236932,
+   "user_attrs": {
+    "balanced_accuracy": 0.6781018365516265,
+    "f1": 0.7481969269363437,
+    "log_loss": 0.585661534236932,
+    "overfit_gap": 0.03635950847208774,
+    "roc_auc": 0.7839905791605244,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 12.87500206984484,
+    "gamma": 0.00044913347004067354,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5559835754947382,
+   "user_attrs": {
+    "balanced_accuracy": 0.6788737547802275,
+    "f1": 0.748824082784572,
+    "log_loss": 0.5559835754947382,
+    "overfit_gap": 0.0012856223375049547,
+    "roc_auc": 0.783697334370129,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 26.269637229274416,
+    "gamma": 0.0034298962741013163,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5539096839119059,
+   "user_attrs": {
+    "balanced_accuracy": 0.673302724139559,
+    "f1": 0.7425149700598802,
+    "log_loss": 0.5539096839119059,
+    "overfit_gap": 0.010961802908575569,
+    "roc_auc": 0.7849310302787251,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 19.99328653099209,
+    "gamma": 0.0111097750303877,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.566735286369295,
+   "user_attrs": {
+    "balanced_accuracy": 0.6719430149662433,
+    "f1": 0.7454035525085696,
+    "log_loss": 0.566735286369295,
+    "overfit_gap": 0.030271753342827612,
+    "roc_auc": 0.7759491760379604,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "C": 6.366552216805023,
+    "gamma": 0.005076134213971264,
+    "class_weight": "balanced",
+    "calibration": "sigmoid"
+   },
+   "value": 0.5526632073810168,
+   "user_attrs": {
+    "balanced_accuracy": 0.6815341579717671,
+    "f1": 0.7454603376871615,
+    "log_loss": 0.5526632073810168,
+    "overfit_gap": 0.007899768127549,
+    "roc_auc": 0.7862704118611588,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "C": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.01, \"high\": 100.0, \"log\": true}}",
+    "gamma": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}",
+    "class_weight": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"balanced\"]}}",
+    "calibration": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"sigmoid\", \"isotonic\"]}}"
+   }
+  }
+ ]
+}

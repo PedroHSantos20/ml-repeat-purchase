@@ -1,0 +1,1233 @@
+{
+ "direction": "MAXIMIZE",
+ "user_attrs": {
+  "experiment_version": "project_v1",
+  "gap_days": 90,
+  "input_fingerprint": "ea2a51e807af9f66e4db3b10205b10da157151090877ebb56bc827a76c099937",
+  "objective": "f1",
+  "validation_years": [
+   2020,
+   2021,
+   2022,
+   2023
+  ]
+ },
+ "trials": [
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7393536695862277,
+   "user_attrs": {
+    "balanced_accuracy": 0.6503363863840235,
+    "f1": 0.7393536695862277,
+    "log_loss": 0.5913463082325551,
+    "overfit_gap": 0.035764900500153324,
+    "roc_auc": 0.7622042247036103,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.13826232179369857
+   },
+   "value": 0.744372494603762,
+   "user_attrs": {
+    "balanced_accuracy": 0.6660273358198385,
+    "f1": 0.744372494603762,
+    "log_loss": 0.5695461893730022,
+    "overfit_gap": 0.01005304211239555,
+    "roc_auc": 0.7782957835453022,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.00048094619675015767
+   },
+   "value": 0.7469586374695864,
+   "user_attrs": {
+    "balanced_accuracy": 0.6631698220102922,
+    "f1": 0.7469586374695864,
+    "log_loss": 0.571238282704951,
+    "overfit_gap": 0.01135328100023647,
+    "roc_auc": 0.7781969597579603,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.00013726318898045882
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713086463580803,
+    "overfit_gap": 0.011417209560178804,
+    "roc_auc": 0.7781814917312433,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7393536695862277,
+   "user_attrs": {
+    "balanced_accuracy": 0.6503363863840235,
+    "f1": 0.7393536695862277,
+    "log_loss": 0.5913463082325551,
+    "overfit_gap": 0.035764900500153324,
+    "roc_auc": 0.7622042247036103,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7393536695862277,
+   "user_attrs": {
+    "balanced_accuracy": 0.6503363863840235,
+    "f1": 0.7393536695862277,
+    "log_loss": 0.5913463082325551,
+    "overfit_gap": 0.035764900500153324,
+    "roc_auc": 0.7622042247036103,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.74383186110265,
+   "user_attrs": {
+    "balanced_accuracy": 0.6598850384778812,
+    "f1": 0.74383186110265,
+    "log_loss": 0.5803779950008063,
+    "overfit_gap": 0.023049596486190788,
+    "roc_auc": 0.7693160023777323,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.74383186110265,
+   "user_attrs": {
+    "balanced_accuracy": 0.6598850384778812,
+    "f1": 0.74383186110265,
+    "log_loss": 0.5803779950008063,
+    "overfit_gap": 0.023049596486190788,
+    "roc_auc": 0.7693160023777323,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.74383186110265,
+   "user_attrs": {
+    "balanced_accuracy": 0.6598850384778812,
+    "f1": 0.74383186110265,
+    "log_loss": 0.5803779950008063,
+    "overfit_gap": 0.023049596486190788,
+    "roc_auc": 0.7693160023777323,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.45967312291635026
+   },
+   "value": 0.7410863045651449,
+   "user_attrs": {
+    "balanced_accuracy": 0.6952374769840894,
+    "f1": 0.7410863045651449,
+    "log_loss": 0.5827096185938304,
+    "overfit_gap": 0.012255054030922558,
+    "roc_auc": 0.777229242491353,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.011835381925371462
+   },
+   "value": 0.7457938207402875,
+   "user_attrs": {
+    "balanced_accuracy": 0.6642734054105094,
+    "f1": 0.7457938207402875,
+    "log_loss": 0.5734913105368952,
+    "overfit_gap": 0.017301727088635754,
+    "roc_auc": 0.7743358548420366,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.007586993389531216
+   },
+   "value": 0.7434356216387219,
+   "user_attrs": {
+    "balanced_accuracy": 0.6760717152164676,
+    "f1": 0.7434356216387219,
+    "log_loss": 0.5699791310647935,
+    "overfit_gap": 0.010173776036220522,
+    "roc_auc": 0.7786666906081186,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.74383186110265,
+   "user_attrs": {
+    "balanced_accuracy": 0.6598850384778812,
+    "f1": 0.74383186110265,
+    "log_loss": 0.5803779950008063,
+    "overfit_gap": 0.023049596486190788,
+    "roc_auc": 0.7693160023777323,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7451583154011682,
+   "user_attrs": {
+    "balanced_accuracy": 0.6656496388272508,
+    "f1": 0.7451583154011682,
+    "log_loss": 0.5713370370157747,
+    "overfit_gap": 0.01144294826893913,
+    "roc_auc": 0.7781749922304169,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.003208086900761479
+   },
+   "value": 0.7447724477244773,
+   "user_attrs": {
+    "balanced_accuracy": 0.665301449412209,
+    "f1": 0.7447724477244773,
+    "log_loss": 0.5707138464660604,
+    "overfit_gap": 0.010870437799036708,
+    "roc_auc": 0.7784477144791958,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "none"
+   },
+   "value": 0.7393536695862277,
+   "user_attrs": {
+    "balanced_accuracy": 0.6503363863840235,
+    "f1": 0.7393536695862277,
+    "log_loss": 0.5913463082325551,
+    "overfit_gap": 0.035764900500153324,
+    "roc_auc": 0.7622042247036103,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.74383186110265,
+   "user_attrs": {
+    "balanced_accuracy": 0.6598850384778812,
+    "f1": 0.74383186110265,
+    "log_loss": 0.5803779950008063,
+    "overfit_gap": 0.023049596486190788,
+    "roc_auc": 0.7693160023777323,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "value",
+    "shrinkage": 0.054663902149346216
+   },
+   "value": 0.7453263867606497,
+   "user_attrs": {
+    "balanced_accuracy": 0.6645000236060621,
+    "f1": 0.7453263867606497,
+    "log_loss": 0.5661225969626232,
+    "overfit_gap": 0.005938502891044972,
+    "roc_auc": 0.7801187611363274,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}",
+    "shrinkage": "{\"name\": \"FloatDistribution\", \"attributes\": {\"step\": null, \"low\": 0.0001, \"high\": 1.0, \"log\": true}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "shrinkage_mode": "auto"
+   },
+   "value": 0.7479674796747967,
+   "user_attrs": {
+    "balanced_accuracy": 0.6599936263632501,
+    "f1": 0.7479674796747967,
+    "log_loss": 0.5693747559739597,
+    "overfit_gap": 0.00949045848815308,
+    "roc_auc": 0.7787199796078392,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "shrinkage_mode": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"none\", \"auto\", \"value\"]}}"
+   }
+  }
+ ]
+}

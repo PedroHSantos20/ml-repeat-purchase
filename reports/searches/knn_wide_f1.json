@@ -1,0 +1,1457 @@
+{
+ "direction": "MAXIMIZE",
+ "user_attrs": {
+  "experiment_version": "project_v1",
+  "gap_days": 90,
+  "input_fingerprint": "ea2a51e807af9f66e4db3b10205b10da157151090877ebb56bc827a76c099937",
+  "objective": "f1",
+  "validation_years": [
+   2020,
+   2021,
+   2022,
+   2023
+  ]
+ },
+ "trials": [
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 79,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7419146183699871,
+   "user_attrs": {
+    "balanced_accuracy": 0.6836952929512299,
+    "f1": 0.7419146183699871,
+    "log_loss": 0.5689318382177057,
+    "overfit_gap": 0.019197957734125803,
+    "roc_auc": 0.7759155177309051,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 67,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7387218045112782,
+   "user_attrs": {
+    "balanced_accuracy": 0.666023794910533,
+    "f1": 0.7387218045112782,
+    "log_loss": 0.5657017142504395,
+    "overfit_gap": 0.5657017142504392,
+    "roc_auc": 0.7777216114296306,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 4,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.7275189599133262,
+   "user_attrs": {
+    "balanced_accuracy": 0.5807539776214532,
+    "f1": 0.7275189599133262,
+    "log_loss": 2.9571804808386153,
+    "overfit_gap": 2.5616841996596236,
+    "roc_auc": 0.7281262330519176,
+    "threshold": 0.15
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 6,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7369654364381957,
+   "user_attrs": {
+    "balanced_accuracy": 0.6329375383598508,
+    "f1": 0.7369654364381957,
+    "log_loss": 1.752329837117117,
+    "overfit_gap": 1.7523298067165713,
+    "roc_auc": 0.7485020001339144,
+    "threshold": 0.25
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 33,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.7336989640463132,
+   "user_attrs": {
+    "balanced_accuracy": 0.6471861574052217,
+    "f1": 0.7336989640463132,
+    "log_loss": 0.5910064950274749,
+    "overfit_gap": 0.05595219983967431,
+    "roc_auc": 0.7647419262595185,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 1,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.6732813607370659,
+   "user_attrs": {
+    "balanced_accuracy": 0.6460341815778292,
+    "f1": 0.6732813607370659,
+    "log_loss": 12.721967890670577,
+    "overfit_gap": 12.721967890670577,
+    "roc_auc": 0.6473781317661507,
+    "threshold": 0.5
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 3,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.7285106382978723,
+   "user_attrs": {
+    "balanced_accuracy": 0.6059735139983948,
+    "f1": 0.7285106382978723,
+    "log_loss": 4.172203335181364,
+    "overfit_gap": 3.8250600734043063,
+    "roc_auc": 0.7210066207530526,
+    "threshold": 0.19
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 106,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.7389917038927888,
+   "user_attrs": {
+    "balanced_accuracy": 0.6743897832963506,
+    "f1": 0.7389917038927888,
+    "log_loss": 0.5731072019891326,
+    "overfit_gap": 0.018306542258151648,
+    "roc_auc": 0.7708281939665269,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 1,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.6688218390804598,
+   "user_attrs": {
+    "balanced_accuracy": 0.6474694301496624,
+    "f1": 0.6688218390804598,
+    "log_loss": 12.696602213711252,
+    "overfit_gap": 12.696602213711252,
+    "roc_auc": 0.6482478617657735,
+    "threshold": 0.5
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 21,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7330203442879499,
+   "user_attrs": {
+    "balanced_accuracy": 0.6585772626410462,
+    "f1": 0.7330203442879499,
+    "log_loss": 0.593821803708976,
+    "overfit_gap": 0.5938217394078048,
+    "roc_auc": 0.7635985485839843,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 25,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7365042311059236,
+   "user_attrs": {
+    "balanced_accuracy": 0.630516736697984,
+    "f1": 0.7365042311059236,
+    "log_loss": 0.592627049526728,
+    "overfit_gap": 0.06765719164935166,
+    "roc_auc": 0.7713818611631356,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 276,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7444444444444445,
+   "user_attrs": {
+    "balanced_accuracy": 0.6665266040319153,
+    "f1": 0.7444444444444445,
+    "log_loss": 0.5641773232223142,
+    "overfit_gap": -0.003312228162556663,
+    "roc_auc": 0.7777319465807213,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 352,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7427293064876958,
+   "user_attrs": {
+    "balanced_accuracy": 0.6795961002785516,
+    "f1": 0.7427293064876958,
+    "log_loss": 0.5668357365289576,
+    "overfit_gap": -0.004962444501848073,
+    "roc_auc": 0.7785147468733291,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 464,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7415307402760352,
+   "user_attrs": {
+    "balanced_accuracy": 0.6700344648505736,
+    "f1": 0.7415307402760352,
+    "log_loss": 0.5730697099407995,
+    "overfit_gap": -0.005048624560200554,
+    "roc_auc": 0.7770927054496423,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 235,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7420758234928527,
+   "user_attrs": {
+    "balanced_accuracy": 0.6665856191870072,
+    "f1": 0.7420758234928527,
+    "log_loss": 0.5577834951540194,
+    "overfit_gap": 0.5577834951540191,
+    "roc_auc": 0.7795518143911928,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 298,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7428940568475452,
+   "user_attrs": {
+    "balanced_accuracy": 0.684316132382796,
+    "f1": 0.7428940568475452,
+    "log_loss": 0.5687342340644371,
+    "overfit_gap": -0.0018754016747151991,
+    "roc_auc": 0.7723312065579283,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 246,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7413220645940235,
+   "user_attrs": {
+    "balanced_accuracy": 0.6525766016713092,
+    "f1": 0.7413220645940235,
+    "log_loss": 0.5658613634212429,
+    "overfit_gap": -0.0013808356970121949,
+    "roc_auc": 0.7733480612647755,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7344734473447345,
+   "user_attrs": {
+    "balanced_accuracy": 0.6410143524857184,
+    "f1": 0.7344734473447345,
+    "log_loss": 0.7997410120583879,
+    "overfit_gap": 0.31843803098194784,
+    "roc_auc": 0.7587178139501743,
+    "threshold": 0.32
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 92,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7395736793327155,
+   "user_attrs": {
+    "balanced_accuracy": 0.6608505264151834,
+    "f1": 0.7395736793327155,
+    "log_loss": 0.5689035100564384,
+    "overfit_gap": 0.017930869939663863,
+    "roc_auc": 0.7763085921300322,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 14,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.738558352402746,
+   "user_attrs": {
+    "balanced_accuracy": 0.6236650771918228,
+    "f1": 0.738558352402746,
+    "log_loss": 0.7360942915687321,
+    "overfit_gap": 0.7360942915687319,
+    "roc_auc": 0.7682797870532811,
+    "threshold": 0.26
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 132,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.744215530903328,
+   "user_attrs": {
+    "balanced_accuracy": 0.6778421698692224,
+    "f1": 0.744215530903328,
+    "log_loss": 0.5761828368610613,
+    "overfit_gap": 0.5761825058114713,
+    "roc_auc": 0.769238879602049,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 472,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7401719901719902,
+   "user_attrs": {
+    "balanced_accuracy": 0.6589750247863652,
+    "f1": 0.7401719901719902,
+    "log_loss": 0.5780829260171874,
+    "overfit_gap": 0.578081875621985,
+    "roc_auc": 0.7628261771563871,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 145,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.73989898989899,
+   "user_attrs": {
+    "balanced_accuracy": 0.670789858835749,
+    "f1": 0.73989898989899,
+    "log_loss": 0.5770238453119055,
+    "overfit_gap": 0.5770234853335674,
+    "roc_auc": 0.7681826594044259,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 232,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.737710117348557,
+   "user_attrs": {
+    "balanced_accuracy": 0.6701985269817289,
+    "f1": 0.737710117348557,
+    "log_loss": 0.5713927176858945,
+    "overfit_gap": 0.0008581850701099014,
+    "roc_auc": 0.762931585812967,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 67,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7384318766066839,
+   "user_attrs": {
+    "balanced_accuracy": 0.6767645531372457,
+    "f1": 0.7384318766066839,
+    "log_loss": 0.5693440996792029,
+    "overfit_gap": 0.5693438989143061,
+    "roc_auc": 0.7753551414551043,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 191,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.742979242979243,
+   "user_attrs": {
+    "balanced_accuracy": 0.659763467258392,
+    "f1": 0.742979242979243,
+    "log_loss": 0.573669268460479,
+    "overfit_gap": 0.012055531171552003,
+    "roc_auc": 0.7756157531971023,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 177,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7409855769230769,
+   "user_attrs": {
+    "balanced_accuracy": 0.6500802606109248,
+    "f1": 0.7409855769230769,
+    "log_loss": 0.5726530038008546,
+    "overfit_gap": 0.011956937930487105,
+    "roc_auc": 0.7760535718837411,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 45,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7363723302518329,
+   "user_attrs": {
+    "balanced_accuracy": 0.6708028421698692,
+    "f1": 0.7363723302518329,
+    "log_loss": 0.5709753302019319,
+    "overfit_gap": 0.030355562559008786,
+    "roc_auc": 0.7739522297263001,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 95,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7451355661881978,
+   "user_attrs": {
+    "balanced_accuracy": 0.6816852367688022,
+    "f1": 0.7451355661881978,
+    "log_loss": 0.5661073205819992,
+    "overfit_gap": 0.566107320581999,
+    "roc_auc": 0.778489234962789,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 122,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7447803053910875,
+   "user_attrs": {
+    "balanced_accuracy": 0.6711710967376422,
+    "f1": 0.7447803053910875,
+    "log_loss": 0.5664317491712063,
+    "overfit_gap": 0.566431749171206,
+    "roc_auc": 0.7795608758576515,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 99,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7440944881889764,
+   "user_attrs": {
+    "balanced_accuracy": 0.6923044237760256,
+    "f1": 0.7440944881889764,
+    "log_loss": 0.566267889514474,
+    "overfit_gap": 0.5662678895144739,
+    "roc_auc": 0.7783352770688878,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 423,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7416004886988393,
+   "user_attrs": {
+    "balanced_accuracy": 0.6582951701997073,
+    "f1": 0.7416004886988393,
+    "log_loss": 0.5646548189045562,
+    "overfit_gap": 0.5646548189045559,
+    "roc_auc": 0.7797946124860922,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 58,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7402949142341257,
+   "user_attrs": {
+    "balanced_accuracy": 0.6498831499929182,
+    "f1": 0.7402949142341257,
+    "log_loss": 0.5658302367397383,
+    "overfit_gap": 0.5658302367397381,
+    "roc_auc": 0.7796734982289713,
+    "threshold": 0.33
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 136,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7408328154133001,
+   "user_attrs": {
+    "balanced_accuracy": 0.665041782729805,
+    "f1": 0.7408328154133001,
+    "log_loss": 0.5706027079869238,
+    "overfit_gap": 0.5706023649871825,
+    "roc_auc": 0.7733683216472043,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 273,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7367418228008892,
+   "user_attrs": {
+    "balanced_accuracy": 0.6695776875501629,
+    "f1": 0.7367418228008892,
+    "log_loss": 0.571050262861516,
+    "overfit_gap": 0.5710496264281972,
+    "roc_auc": 0.7634459721890812,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 152,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7435193656602622,
+   "user_attrs": {
+    "balanced_accuracy": 0.6600361172749162,
+    "f1": 0.7435193656602622,
+    "log_loss": 0.5695835428806357,
+    "overfit_gap": 0.5695835428806355,
+    "roc_auc": 0.7779685498210619,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 37,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7374470659407139,
+   "user_attrs": {
+    "balanced_accuracy": 0.6485954393088145,
+    "f1": 0.7374470659407139,
+    "log_loss": 0.5701775191775216,
+    "overfit_gap": 0.5701775191775214,
+    "roc_auc": 0.7739502962586986,
+    "threshold": 0.35
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 48,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7354995444883086,
+   "user_attrs": {
+    "balanced_accuracy": 0.6479285680562769,
+    "f1": 0.7354995444883086,
+    "log_loss": 0.5752485366219591,
+    "overfit_gap": 0.5752484022363302,
+    "roc_auc": 0.7685551677262012,
+    "threshold": 0.35
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 35,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7387780548628429,
+   "user_attrs": {
+    "balanced_accuracy": 0.6638756432651904,
+    "f1": 0.7387780548628429,
+    "log_loss": 0.5699567770827324,
+    "overfit_gap": 0.5699567770827323,
+    "roc_auc": 0.7782815029826494,
+    "threshold": 0.35
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 76,
+    "weights": "uniform",
+    "p": 2
+   },
+   "value": 0.7347068145800317,
+   "user_attrs": {
+    "balanced_accuracy": 0.6662633964402058,
+    "f1": 0.7347068145800317,
+    "log_loss": 0.5789151575307925,
+    "overfit_gap": 0.024352377523521013,
+    "roc_auc": 0.7634998272491219,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 95,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7377358490566037,
+   "user_attrs": {
+    "balanced_accuracy": 0.6664770313016383,
+    "f1": 0.7377358490566037,
+    "log_loss": 0.5758618323298783,
+    "overfit_gap": 0.5758615854509268,
+    "roc_auc": 0.7680563767133068,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 84,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.741504854368932,
+   "user_attrs": {
+    "balanced_accuracy": 0.655148482130211,
+    "f1": 0.741504854368932,
+    "log_loss": 0.5652574013033596,
+    "overfit_gap": 0.5652574013033592,
+    "roc_auc": 0.7796292759851171,
+    "threshold": 0.34
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 312,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7441110035495321,
+   "user_attrs": {
+    "balanced_accuracy": 0.6853607006279212,
+    "f1": 0.7441110035495321,
+    "log_loss": 0.5650908751137502,
+    "overfit_gap": 0.56509087511375,
+    "roc_auc": 0.7751179093367342,
+    "threshold": 0.41
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 381,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7408136482939632,
+   "user_attrs": {
+    "balanced_accuracy": 0.6884448326330201,
+    "f1": 0.7408136482939632,
+    "log_loss": 0.5679769447319525,
+    "overfit_gap": 0.5679769447319523,
+    "roc_auc": 0.7738483281303763,
+    "threshold": 0.42
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 154,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7430512662137122,
+   "user_attrs": {
+    "balanced_accuracy": 0.6650583069732308,
+    "f1": 0.7430512662137122,
+    "log_loss": 0.5668748400536374,
+    "overfit_gap": 0.5668748400536373,
+    "roc_auc": 0.7797949418906336,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 249,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.742126598066729,
+   "user_attrs": {
+    "balanced_accuracy": 0.6681589632217554,
+    "f1": 0.742126598066729,
+    "log_loss": 0.5622331777586171,
+    "overfit_gap": 0.5622331777586169,
+    "roc_auc": 0.7760859050124653,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 73,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7431659249841068,
+   "user_attrs": {
+    "balanced_accuracy": 0.6777961380482508,
+    "f1": 0.7431659249841068,
+    "log_loss": 0.5691910301245658,
+    "overfit_gap": 0.02067019743104731,
+    "roc_auc": 0.7759955357951666,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 91,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7375201288244766,
+   "user_attrs": {
+    "balanced_accuracy": 0.6766429819177564,
+    "f1": 0.7375201288244766,
+    "log_loss": 0.5662890044715163,
+    "overfit_gap": 0.566289004471516,
+    "roc_auc": 0.7783735520137556,
+    "threshold": 0.4
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 414,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.742754705706603,
+   "user_attrs": {
+    "balanced_accuracy": 0.6497485954393089,
+    "f1": 0.742754705706603,
+    "log_loss": 0.5670214017442765,
+    "overfit_gap": 0.5670205719814162,
+    "roc_auc": 0.770581129049339,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 38,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7417533432392274,
+   "user_attrs": {
+    "balanced_accuracy": 0.6459810679382465,
+    "f1": 0.7417533432392274,
+    "log_loss": 0.5847649072706155,
+    "overfit_gap": 0.5847647764161642,
+    "roc_auc": 0.7744805844259237,
+    "threshold": 0.31
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 23,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.732498577120091,
+   "user_attrs": {
+    "balanced_accuracy": 0.6129502856333506,
+    "f1": 0.732498577120091,
+    "log_loss": 0.6009835485852635,
+    "overfit_gap": 0.6009835485852633,
+    "roc_auc": 0.7677008287938762,
+    "threshold": 0.29
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 109,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.7422024188415022,
+   "user_attrs": {
+    "balanced_accuracy": 0.6771752986166848,
+    "f1": 0.7422024188415022,
+    "log_loss": 0.5707255990247316,
+    "overfit_gap": 0.01677229329164792,
+    "roc_auc": 0.7742500690316031,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 112,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7442879499217527,
+   "user_attrs": {
+    "balanced_accuracy": 0.6724717907558662,
+    "f1": 0.7442879499217527,
+    "log_loss": 0.5666078856799861,
+    "overfit_gap": 0.5666078856799859,
+    "roc_auc": 0.7789086148520163,
+    "threshold": 0.36
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "all",
+    "n_neighbors": 146,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.741421568627451,
+   "user_attrs": {
+    "balanced_accuracy": 0.6594447854208961,
+    "f1": 0.741421568627451,
+    "log_loss": 0.5718563200578468,
+    "overfit_gap": 0.013892557124052324,
+    "roc_auc": 0.7765039154901685,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 272,
+    "weights": "distance",
+    "p": 2
+   },
+   "value": 0.7399813606710158,
+   "user_attrs": {
+    "balanced_accuracy": 0.6638461356876446,
+    "f1": 0.7399813606710158,
+    "log_loss": 0.5622666438478506,
+    "overfit_gap": 0.5622660523768737,
+    "roc_auc": 0.7725681009780384,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 291,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7467838092249764,
+   "user_attrs": {
+    "balanced_accuracy": 0.6766335394929418,
+    "f1": 0.7467838092249764,
+    "log_loss": 0.5595529419626684,
+    "overfit_gap": 0.5595529419626681,
+    "roc_auc": 0.7803091663785242,
+    "threshold": 0.39
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 1,
+    "weights": "uniform",
+    "p": 1
+   },
+   "value": 0.6743020758768791,
+   "user_attrs": {
+    "balanced_accuracy": 0.6517232425286814,
+    "f1": 0.6743020758768791,
+    "log_loss": 12.535166274374035,
+    "overfit_gap": 12.535166274374035,
+    "roc_auc": 0.6532672280091297,
+    "threshold": 0.5
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 195,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7453646477132262,
+   "user_attrs": {
+    "balanced_accuracy": 0.6682215192861527,
+    "f1": 0.7453646477132262,
+    "log_loss": 0.5689093085582206,
+    "overfit_gap": 0.5689093085582205,
+    "roc_auc": 0.779113070571916,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 268,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.7408320493066256,
+   "user_attrs": {
+    "balanced_accuracy": 0.6613202870497144,
+    "f1": 0.7408320493066256,
+    "log_loss": 0.5589104607102803,
+    "overfit_gap": 0.55891046071028,
+    "roc_auc": 0.7800189684793744,
+    "threshold": 0.38
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  },
+  {
+   "state": "COMPLETE",
+   "params": {
+    "columns": "selected",
+    "n_neighbors": 192,
+    "weights": "distance",
+    "p": 1
+   },
+   "value": 0.745584133870468,
+   "user_attrs": {
+    "balanced_accuracy": 0.6697193239223833,
+    "f1": 0.745584133870468,
+    "log_loss": 0.5688795343419311,
+    "overfit_gap": 0.5688795343419308,
+    "roc_auc": 0.7791504563373779,
+    "threshold": 0.37
+   },
+   "distributions": {
+    "columns": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"all\", \"selected\"]}}",
+    "n_neighbors": "{\"name\": \"IntDistribution\", \"attributes\": {\"log\": true, \"step\": 1, \"low\": 1, \"high\": 501}}",
+    "weights": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [\"uniform\", \"distance\"]}}",
+    "p": "{\"name\": \"CategoricalDistribution\", \"attributes\": {\"choices\": [1, 2]}}"
+   }
+  }
+ ]
+}
