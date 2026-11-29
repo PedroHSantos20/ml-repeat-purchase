@@ -51,6 +51,7 @@ dependencies = [
     "scikit-learn==1.9.1",
     "scipy==1.18.1",
     "seaborn==0.13.2",
+    "shap>=0.54.1",
     "six==1.17.0",
     "stack-data==0.6.3",
     "threadpoolctl==3.7.0",
