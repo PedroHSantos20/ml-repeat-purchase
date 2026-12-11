@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "adaboost",
+  "nested_tuned_f1": 0.65,
+  "default_f1": 0.7437810945273632,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": -0.09378109452736316,
+  "f1_gain_vs_logistic": -0.11521739130434783,
+  "nested_tuned": 0.6260382674114252,
+  "default": 0.5775529807651196,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": -0.04848528664630558,
+  "gain_vs_logistic": -0.10985823561011832,
+  "threshold": 0.51
+}

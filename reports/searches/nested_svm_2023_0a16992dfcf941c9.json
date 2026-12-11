@@ -1,0 +1,15 @@
+{
+  "outer_year": 2023,
+  "family": "svm",
+  "nested_tuned_f1": 0.744927536231884,
+  "default_f1": 0.7428571428571429,
+  "logistic_f1": 0.7480190174326465,
+  "f1_gain_vs_default": 0.0020703933747411307,
+  "f1_gain_vs_logistic": -0.0030914812007625248,
+  "nested_tuned": 0.5695586501459048,
+  "default": 0.5728254254769987,
+  "logistic": 0.549939362645898,
+  "gain_vs_default": 0.003266775331093874,
+  "gain_vs_logistic": -0.019619287500006743,
+  "threshold": 0.35
+}

@@ -1,0 +1,15 @@
+{
+  "outer_year": 2023,
+  "family": "naive_bayes",
+  "nested_tuned_f1": 0.7611940298507462,
+  "default_f1": 0.6181818181818182,
+  "logistic_f1": 0.7480190174326465,
+  "f1_gain_vs_default": 0.14301221166892808,
+  "f1_gain_vs_logistic": 0.013175012418099707,
+  "nested_tuned": 0.6388445916262125,
+  "default": 2.7428056131159253,
+  "logistic": 0.549939362645898,
+  "gain_vs_default": 2.1039610214897126,
+  "gain_vs_logistic": -0.0889052289803145,
+  "threshold": 0.35
+}

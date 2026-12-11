@@ -1,0 +1,15 @@
+{
+  "outer_year": 2022,
+  "family": "gradboost",
+  "nested_tuned_f1": 0.6898395721925134,
+  "default_f1": 0.6870026525198939,
+  "logistic_f1": 0.7115384615384616,
+  "f1_gain_vs_default": 0.0028369196726194534,
+  "f1_gain_vs_logistic": -0.021698889345948214,
+  "nested_tuned": 0.553064606636958,
+  "default": 0.562034140854975,
+  "logistic": 0.5700855240413816,
+  "gain_vs_default": 0.00896953421801705,
+  "gain_vs_logistic": 0.017020917404423574,
+  "threshold": 0.34
+}

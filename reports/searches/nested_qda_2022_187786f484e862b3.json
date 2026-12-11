@@ -1,0 +1,15 @@
+{
+  "outer_year": 2022,
+  "family": "qda",
+  "nested_tuned_f1": 0.6701298701298701,
+  "default_f1": 0.6998341625207297,
+  "logistic_f1": 0.7115384615384616,
+  "f1_gain_vs_default": -0.029704292390859588,
+  "f1_gain_vs_logistic": -0.04140859140859143,
+  "nested_tuned": 1.2867887613729048,
+  "default": 1.9557289613635924,
+  "logistic": 0.5700855240413816,
+  "gain_vs_default": 0.6689401999906877,
+  "gain_vs_logistic": -0.7167032373315232,
+  "threshold": 0.06
+}

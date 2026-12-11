@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "random_forest",
+  "nested_tuned_f1": 0.7663157894736842,
+  "default_f1": 0.7530120481927711,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.01330374128091305,
+  "f1_gain_vs_logistic": 0.0010983981693363232,
+  "nested_tuned": 0.5205483720347956,
+  "default": 0.5250465553997978,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 0.004498183365002184,
+  "gain_vs_logistic": -0.0043683402334887544,
+  "threshold": 0.42
+}

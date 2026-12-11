@@ -1,0 +1,15 @@
+{
+  "outer_year": 2023,
+  "family": "decision_tree",
+  "nested_tuned_f1": 0.7696709585121603,
+  "default_f1": 0.6243567753001715,
+  "logistic_f1": 0.7480190174326465,
+  "f1_gain_vs_default": 0.14531418321198875,
+  "f1_gain_vs_logistic": 0.021651941079513737,
+  "nested_tuned": 0.5597224945975579,
+  "default": 14.726791216822122,
+  "logistic": 0.549939362645898,
+  "gain_vs_default": 14.167068722224563,
+  "gain_vs_logistic": -0.009783131951659807,
+  "threshold": 0.38
+}

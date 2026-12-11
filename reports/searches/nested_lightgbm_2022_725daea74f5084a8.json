@@ -1,0 +1,15 @@
+{
+  "outer_year": 2022,
+  "family": "lightgbm",
+  "nested_tuned_f1": 0.7058823529411765,
+  "default_f1": 0.6815789473684211,
+  "logistic_f1": 0.7115384615384616,
+  "f1_gain_vs_default": 0.024303405572755454,
+  "f1_gain_vs_logistic": -0.005656108597285048,
+  "nested_tuned": 0.5852823300689515,
+  "default": 0.5965021000314867,
+  "logistic": 0.5700855240413816,
+  "gain_vs_default": 0.011219769962535264,
+  "gain_vs_logistic": -0.015196806027569898,
+  "threshold": 0.44
+}

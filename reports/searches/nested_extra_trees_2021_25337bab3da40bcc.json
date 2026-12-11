@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "extra_trees",
+  "nested_tuned_f1": 0.7665289256198347,
+  "default_f1": 0.7598784194528876,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.006650506166947068,
+  "f1_gain_vs_logistic": 0.0013115343154868064,
+  "nested_tuned": 0.5197600816193934,
+  "default": 0.5308409145432545,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 0.011080832923861195,
+  "gain_vs_logistic": -0.0035800498180864615,
+  "threshold": 0.41
+}

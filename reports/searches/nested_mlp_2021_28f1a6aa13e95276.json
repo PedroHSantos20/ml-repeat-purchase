@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "mlp",
+  "nested_tuned_f1": 0.7423312883435583,
+  "default_f1": 0.740395809080326,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.0019354792632323425,
+  "f1_gain_vs_logistic": -0.022886102960789523,
+  "nested_tuned": 0.5325651182541578,
+  "default": 0.5420777575908236,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 0.009512639336665796,
+  "gain_vs_logistic": -0.01638508645285086,
+  "threshold": 0.27
+}

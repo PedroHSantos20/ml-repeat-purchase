@@ -1,0 +1,15 @@
+{
+  "outer_year": 2023,
+  "family": "catboost",
+  "nested_tuned_f1": 0.7667638483965015,
+  "default_f1": 0.7584187408491947,
+  "logistic_f1": 0.7480190174326465,
+  "f1_gain_vs_default": 0.008345107547306774,
+  "f1_gain_vs_logistic": 0.01874483096385493,
+  "nested_tuned": 0.5396701220169636,
+  "default": 0.5521337846308014,
+  "logistic": 0.549939362645898,
+  "gain_vs_default": 0.0124636626138378,
+  "gain_vs_logistic": 0.010269240628934417,
+  "threshold": 0.36
+}

@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "svm",
+  "nested_tuned_f1": 0.7408142999006951,
+  "default_f1": 0.7316602316602316,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.009154068240463498,
+  "f1_gain_vs_logistic": -0.02440309140365271,
+  "nested_tuned": 0.5543073817452191,
+  "default": 0.5823077417357354,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 0.02800035999051631,
+  "gain_vs_logistic": -0.0381273499439122,
+  "threshold": 0.34
+}

@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "xgboost",
+  "nested_tuned_f1": 0.7663934426229508,
+  "default_f1": 0.7518324607329843,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.014560981889966573,
+  "f1_gain_vs_logistic": 0.0011760513186029886,
+  "nested_tuned": 0.5136308758082967,
+  "default": 0.6122504487737345,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 0.09861957296543777,
+  "gain_vs_logistic": 0.0025491559930101992,
+  "threshold": 0.35
+}

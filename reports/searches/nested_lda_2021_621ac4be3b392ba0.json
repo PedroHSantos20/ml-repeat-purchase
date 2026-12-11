@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "lda",
+  "nested_tuned_f1": 0.7577639751552795,
+  "default_f1": 0.76875,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": -0.010986024844720554,
+  "f1_gain_vs_logistic": -0.007453416149068359,
+  "nested_tuned": 0.5662770187841165,
+  "default": 0.5199533505869419,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": -0.046323668197174594,
+  "gain_vs_logistic": -0.05009698698280962,
+  "threshold": 0.36
+}

@@ -1,0 +1,15 @@
+{
+  "outer_year": 2023,
+  "family": "logistic_splines",
+  "nested_tuned_f1": 0.7394957983193278,
+  "default_f1": 0.7488151658767772,
+  "logistic_f1": 0.7480190174326465,
+  "f1_gain_vs_default": -0.009319367557449443,
+  "f1_gain_vs_logistic": -0.00852321911331877,
+  "nested_tuned": 0.5546846752212949,
+  "default": 0.5598241615011949,
+  "logistic": 0.549939362645898,
+  "gain_vs_default": 0.0051394862798999075,
+  "gain_vs_logistic": -0.004745312575396898,
+  "threshold": 0.46
+}

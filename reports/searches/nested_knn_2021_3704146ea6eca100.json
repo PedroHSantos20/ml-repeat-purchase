@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "knn",
+  "nested_tuned_f1": 0.7360350492880613,
+  "default_f1": 0.7220512820512821,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.013983767236779188,
+  "f1_gain_vs_logistic": -0.029182342016286555,
+  "nested_tuned": 0.5297234523611318,
+  "default": 2.237283757227413,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 1.707560304866281,
+  "gain_vs_logistic": -0.013543420559824937,
+  "threshold": 0.36
+}

@@ -1,0 +1,15 @@
+{
+  "outer_year": 2021,
+  "family": "naive_bayes",
+  "nested_tuned_f1": 0.7252747252747253,
+  "default_f1": 0.7064935064935065,
+  "logistic_f1": 0.7652173913043478,
+  "f1_gain_vs_default": 0.018781218781218745,
+  "f1_gain_vs_logistic": -0.0399426660296226,
+  "nested_tuned": 0.6121901964377898,
+  "default": 2.194332557586429,
+  "logistic": 0.5161800318013069,
+  "gain_vs_default": 1.5821423611486394,
+  "gain_vs_logistic": -0.09601016463648293,
+  "threshold": 0.3
+}
