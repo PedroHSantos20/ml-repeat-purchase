@@ -4,8 +4,19 @@ Group 07 project for the NOVA IMS Machine Learning course: predicting whether a 
 
 ## Setup
 
+With uv:
+
 ```bash
 uv sync
+```
+
+With pip:
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+# source .venv/bin/activate      # macOS / Linux
+pip install -r requirements.txt
 ```
 
 ## Run order
@@ -25,10 +36,18 @@ In notebook 04, `RUN_SEARCHES = False` loads the saved Optuna searches from `mod
 
 ## Dashboard
 
-After notebook 04 has run:
+After notebook 04 has run, start it from the project root.
+
+With uv:
 
 ```bash
 uv run streamlit run app/dashboard.py
+```
+
+With pip (inside the activated environment):
+
+```bash
+streamlit run app/dashboard.py
 ```
 
 The dashboard reads `holdout_predictions.csv` and `test_predictions.csv` from `data/preprocessed/` and shows the targeting simulator, campaign economics, the next campaign list and the reliability checks.
