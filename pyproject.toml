@@ -54,6 +54,7 @@ dependencies = [
     "shap>=0.54.1",
     "six==1.17.0",
     "stack-data==0.6.3",
+    "streamlit>=1.68.0",
     "threadpoolctl==3.7.0",
     "tornado==6.5.10",
     "tqdm>=4.67.0",
